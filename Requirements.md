@@ -1,4 +1,4 @@
-We gonna create e-commerce platform
+# We gonna create e-commerce platform that
 
 must support next browsers:
 Chrome 61 and later.
