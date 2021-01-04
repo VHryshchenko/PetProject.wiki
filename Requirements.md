@@ -14,4 +14,4 @@ Languages - English and Ukrainian (or russian)
 Tech.stack
 1. Node.js
 2. React.js
-3. DB - MySQL or Postgres
+3. DB - MongoDB or Postgres
